@@ -1,4 +1,4 @@
-# Sharepoint-ModernQuickLinks
+# Sharepoint-ModernQuickLinks - Coming soon to Microsoft Marketplace.
 Make your SharePoint sites more useful at a glance.
 
 SharePoint ModernQuickLinks is a configurable SharePoint application that brings quick links and useful information together in one place.
