@@ -6,7 +6,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-grey" /><img src="https://img.shields.io/badge/Comming soon-green" />
-  <img src="https://img.shields.io/badge/Techno-grey" /><img src="https://img.shields.io/badge/SharePoint-green" />
+  <img src="https://img.shields.io/badge/Techno-grey" /><img src="https://img.shields.io/badge/SharePoint-blue" />
 </p>
 
 # Sharepoint Modern QuickLinks
