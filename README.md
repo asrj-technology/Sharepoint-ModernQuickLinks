@@ -4,7 +4,14 @@
        width="100%">
 </p>
 
-# Sharepoint-ModernQuickLinks - Coming soon to Microsoft Marketplace.
+<p align="center">
+  # Sharepoint-ModernQuickLinks
+  <img src="https://img.shields.io/badge/Status-grey" /><img src="https://img.shields.io/badge/WordPress-21759B?logo=wordpress&logoColor=white" />
+  <img src="https://img.shields.io/badge/Techno-grey" />
+  <img src="https://img.shields.io/badge/WordPress-21759B?logo=wordpress&logoColor=white" />
+  <img src="https://img.shields.io/badge/SharePoint-0078D4?logo=microsoftsharepoint&logoColor=white" />
+</p>
+ - Coming soon to Microsoft Marketplace.
 
 Make your SharePoint sites more useful at a glance. :
 
