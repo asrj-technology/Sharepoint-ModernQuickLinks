@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-grey" /><img src="https://img.shields.io/badge/Comming soon-blue" />
-  <img src="https://img.shields.io/badge/Techno-grey" /><img src="https://img.shields.io/badge/SharePoint-blue?logo=microsoftsharepoint&logoColor=white" />
+  <img src="https://img.shields.io/badge/Status-grey" /><img src="https://img.shields.io/badge/Comming soon-green" />
+  <img src="https://img.shields.io/badge/Techno-grey" /><img src="https://img.shields.io/badge/SharePoint-green?logo=microsoftsharepoint&logoColor=white" />
 </p>
 
 # Sharepoint Modern QuickLinks
