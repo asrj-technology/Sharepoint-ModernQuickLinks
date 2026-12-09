@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-grey" /><img src="https://img.shields.io/badge/Comming soon-green" />
+  <img src="https://img.shields.io/badge/Version-grey" /><img src="https://img.shields.io/badge/Comming soon-green" />
   <img src="https://img.shields.io/badge/Techno-grey" /><img src="https://img.shields.io/badge/SharePoint-blue" />
 </p>
 
