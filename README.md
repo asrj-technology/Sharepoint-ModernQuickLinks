@@ -35,6 +35,13 @@ Whether you need a simple collection of links or a dashboard with useful indicat
 ## Documentation: 
 User documentation and setup instructions will be published here.
 
+## Changelog
+
+<strong>Follow version updates and release notes here:</strong>
+  <a href="https://github.com/asrj-technology/Sharepoint-ModernQuickLinks/blob/main/Changelog.md">
+    Changelog
+  </a>
+
 ## Availability and licensing :
 ModernQuickLinks is designed for Microsoft SharePoint.
 
