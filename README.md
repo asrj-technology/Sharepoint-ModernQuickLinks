@@ -12,10 +12,9 @@
 # Sharepoint Modern QuickLinks
 
 
+## Description : 
 
-Make your SharePoint sites more useful at a glance. :
-
-SharePoint ModernQuickLinks is a configurable SharePoint application that brings quick links and useful information together in one place.
+Make your SharePoint sites more useful at a glance. SharePoint ModernQuickLinks is a configurable SharePoint application that brings quick links and useful information together in one place.
 
 Go beyond simple links: display information from SharePoint lists, track key figures and monitor your objectives directly from your SharePoint site.
 Features
@@ -29,20 +28,19 @@ Features
 - Audience targeting – Show relevant content to the appropriate users.
 - Automatic update - Choose frequency of update of your date in the quick links
   
-Designed for everyday work:
-ModernQuickLinks helps teams access important resources and monitor key figures without having to navigate through multiple SharePoint pages.
+Designed for everyday work, ModernQuickLinks helps teams access important resources and monitor key figures without having to navigate through multiple SharePoint pages.
 
 Whether you need a simple collection of links or a dashboard with useful indicators, you can configure it to suit your needs.
 
-Documentation: 
+## Documentation: 
 User documentation and setup instructions will be published here.
 
-Availability and licensing :
+## Availability and licensing :
 ModernQuickLinks is designed for Microsoft SharePoint.
 
 Licensing and distribution information will be provided separately.
 
-Support :
+## Support :
 Available exclusively through the Microsoft SharePoint Marketplace.
 For questions, feedback or support, please use the GitHub repository's Issues section.
 
