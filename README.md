@@ -22,6 +22,7 @@ Features
 - List statistics – Display item counts, totals, averages and other useful statistics from SharePoint lists or library.
 - Filters – Filter list data to focus on the information that matters.
 - KPI tracking – Set targets and use color coding to quickly identify progress and performance.
+- Progression bar - Display % of progression and progression bar for objectives
 - Flexible configuration – Personalize what each tile displays
 - Cross-site lists – Use lists located on other sites within the same SharePoint tenant.
 - Multilingual support – Adapt the application to different languages (english/French today)
